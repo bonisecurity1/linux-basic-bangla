@@ -2304,3 +2304,11 @@ Ubuntu LTS বা Linux Mint Beginner-এর জন্য ভালো। এগ
 **Education Should Be Free**
 
 </div>
+
+
+---
+<div align="center">
+
+[🏠 Home](../../README.md) | [⏪ Previous Module](../01_module/01_module.md) | [Next Module ⏩](../03_module/03_module.md)
+
+</div>

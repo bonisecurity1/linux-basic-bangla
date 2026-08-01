@@ -42,7 +42,7 @@
 
 # 📚 Course Modules
 
-## Module 01: Introduction to Linux
+## [Module 01: Introduction to Linux](information/01_module/01_module.md)
 
 - Linux কী?
 - Linux-এর ইতিহাস
@@ -57,7 +57,7 @@
 
 ---
 
-## Module 02: Linux Distributions
+## [Module 02: Linux Distributions](information/02_module/02_module.md)
 
 - Linux Distribution কী?
 - Debian-based Distribution
@@ -76,7 +76,7 @@
 
 ---
 
-## Module 03: Linux Installation
+## [Module 03: Linux Installation](information/03_module/03_module.md)
 
 - Linux Installation Requirements
 - ISO File Download
@@ -95,7 +95,7 @@
 
 ---
 
-## Module 04: Linux Desktop Environment
+## [Module 04: Linux Desktop Environment](information/04_module/04_module.md)
 
 - Desktop Environment কী?
 - GNOME
@@ -113,7 +113,7 @@
 
 ---
 
-## Module 05: Terminal and Shell Basics
+## [Module 05: Terminal and Shell Basics](information/05_module/05_module.md)
 
 - Terminal কী?
 - Shell কী?
@@ -147,7 +147,7 @@ echo
 
 ---
 
-## Module 06: Linux File System
+## [Module 06: Linux File System](information/06_module/06_module.md)
 
 - Linux File System Structure
 - Root Directory `/`
@@ -171,7 +171,7 @@ echo
 
 ---
 
-## Module 07: File and Directory Navigation
+## [Module 07: File and Directory Navigation](information/07_module/07_module.md)
 
 - বর্তমান Directory দেখা
 - Directory পরিবর্তন
@@ -196,7 +196,7 @@ tree
 
 ---
 
-## Module 08: File and Directory Management
+## [Module 08: File and Directory Management](information/08_module/08_module.md)
 
 - নতুন File তৈরি
 - নতুন Directory তৈরি
@@ -224,7 +224,7 @@ rmdir
 
 ---
 
-## Module 09: Viewing and Editing Files
+## [Module 09: Viewing and Editing Files](information/09_module/09_module.md)
 
 - Text File দেখা
 - File-এর প্রথম অংশ দেখা
@@ -249,7 +249,7 @@ vim
 
 ---
 
-## Module 10: Working with Text
+## [Module 10: Working with Text](information/10_module/10_module.md)
 
 - Text Search করা
 - Word Count করা
@@ -274,7 +274,7 @@ awk
 
 ---
 
-## Module 11: Input, Output and Redirection
+## [Module 11: Input, Output and Redirection](information/11_module/11_module.md)
 
 - Standard Input
 - Standard Output
@@ -298,7 +298,7 @@ command1 || command2
 
 ---
 
-## Module 12: File Search
+## [Module 12: File Search](information/12_module/12_module.md)
 
 - File খোঁজা
 - Directory খোঁজা
@@ -320,7 +320,7 @@ type
 
 ---
 
-## Module 13: File Compression and Archive
+## [Module 13: File Compression and Archive](information/13_module/13_module.md)
 
 - Archive কী?
 - Compression কী?
@@ -342,7 +342,7 @@ unzip
 
 ---
 
-## Module 14: Users and Groups
+## [Module 14: Users and Groups](information/14_module/14_module.md)
 
 - Linux User কী?
 - Root User
@@ -376,7 +376,7 @@ groups
 
 ---
 
-## Module 15: Linux File Permissions
+## [Module 15: Linux File Permissions](information/15_module/15_module.md)
 
 - File Permission কী?
 - Read Permission
@@ -409,7 +409,7 @@ chgrp
 
 ---
 
-## Module 16: Sudo and Root Access
+## [Module 16: Sudo and Root Access](information/16_module/16_module.md)
 
 - Root User কী?
 - `sudo` কী?
@@ -430,7 +430,7 @@ su -
 
 ---
 
-## Module 17: Package Management
+## [Module 17: Package Management](information/17_module/17_module.md)
 
 - Package কী?
 - Repository কী?
@@ -462,7 +462,7 @@ sudo dnf search package-name
 
 ---
 
-## Module 18: Process Management
+## [Module 18: Process Management](information/18_module/18_module.md)
 
 - Process কী?
 - Process ID
@@ -491,7 +491,7 @@ fg
 
 ---
 
-## Module 19: Service Management
+## [Module 19: Service Management](information/19_module/19_module.md)
 
 - Service কী?
 - Daemon কী?
@@ -516,7 +516,7 @@ systemctl disable service-name
 
 ---
 
-## Module 20: Disk and Storage Basics
+## [Module 20: Disk and Storage Basics](information/20_module/20_module.md)
 
 - Disk এবং Partition
 - Mounted File System
@@ -544,7 +544,7 @@ free -h
 
 ---
 
-## Module 21: Linux Networking Basics
+## [Module 21: Linux Networking Basics](information/21_module/21_module.md)
 
 - IP Address কী?
 - Network Interface
@@ -577,7 +577,7 @@ scp
 
 ---
 
-## Module 22: System Information
+## [Module 22: System Information](information/22_module/22_module.md)
 
 - Operating System Information
 - Kernel Version
@@ -606,7 +606,7 @@ timedatectl
 
 ---
 
-## Module 23: Linux Logs
+## [Module 23: Linux Logs](information/23_module/23_module.md)
 
 - Log কী?
 - Linux Log Directory
@@ -638,7 +638,7 @@ dmesg
 
 ---
 
-## Module 24: Environment Variables
+## [Module 24: Environment Variables](information/24_module/24_module.md)
 
 - Environment Variable কী?
 - Shell Variable
@@ -660,7 +660,7 @@ source ~/.bashrc
 
 ---
 
-## Module 25: Basic Bash Scripting
+## [Module 25: Basic Bash Scripting](information/25_module/25_module.md)
 
 - Bash Script কী?
 - Script File তৈরি
@@ -683,7 +683,7 @@ echo "Welcome to Linux"
 
 ---
 
-## Module 26: Basic Security Practices
+## [Module 26: Basic Security Practices](information/26_module/26_module.md)
 
 - Strong Password ব্যবহার
 - Root User-এর নিরাপদ ব্যবহার
@@ -710,7 +710,7 @@ sudo ufw status
 
 ---
 
-## Module 27: Basic Troubleshooting
+## [Module 27: Basic Troubleshooting](information/27_module/27_module.md)
 
 - Command Not Found
 - Permission Denied
