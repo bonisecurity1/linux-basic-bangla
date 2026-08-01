@@ -1,5 +1,7 @@
 <div align="center">
 
+![Linux Basic Course Banner](Assets/Banner/linux_basic_course_banner.png)
+
 # 🐧 Linux Basic Course
 
 ### 🇧🇩 বাংলাভাষীদের জন্য Linux শেখার প্রাথমিক কোর্স
