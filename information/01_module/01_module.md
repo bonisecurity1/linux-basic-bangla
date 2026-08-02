@@ -653,6 +653,12 @@ Linux Open Source হওয়ায় বিভিন্ন Organization ও Communi
 
 Linux System Architecture ধাপে ধাপে বুঝলে Linux-এর গঠন পরিষ্কার হয়।
 
+<div align="center">
+
+![Linux Architecture Diagram](../../Assets/Images/linux_architecture_diagram.png)
+
+</div>
+
 ```text
 +-------------------------------------+
 |              Users                  |
