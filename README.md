@@ -864,6 +864,18 @@ Identify → Verify → Analyze → Fix → Test → Document
 
 ---
 
+## 🤝 Contributors
+
+Thanks to everyone who has contributed to making this course better! Join us by checking out our [Contributing Guide](CONTRIBUTING.md).
+
+<div align="left">
+  <a href="https://github.com/bonisecurity1/linux-basic-bangla/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=bonisecurity1/linux-basic-bangla" />
+  </a>
+</div>
+
+---
+
 <div align="center">
 
 ## 🐧 Learn Linux in Bangla
