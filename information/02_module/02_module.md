@@ -161,6 +161,12 @@ Ubuntu-এর মধ্যে থাকে—
 5. Gentoo Family
 6. Independent Distribution
 
+<div align="center">
+
+![Linux Distribution Family Tree](../../Assets/Images/linux_distribution_family_tree.png)
+
+</div>
+
 ---
 
 # 5. Debian Family
